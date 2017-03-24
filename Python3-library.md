@@ -5,7 +5,7 @@ Reads a netcdf file.
 Example to read the file `test.nc` in the current directory:
 ```
 import WriteNetcdf
-Infile=''test.nc
+Infile='test.nc'
 InData, Dims=ReadNetcdf.ReadNetcdf(Infile, c_VarName=None, VerboseFlag=False, DebugFlag=False)
 ```
 The output dictionary looks as the one in the WriteNetcdf example.
