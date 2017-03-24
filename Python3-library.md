@@ -1,7 +1,9 @@
 In the directory [*python3*](https://github.com/metno/aerocom-data-correction-tools/tree/master/python3) you will find some python modules that can be used to adjust certain data to aerocom standards.
 
+The following examples will work only if your current directory is the python3 directory from this repository or if you made the path of the python3 directory of this repository known to python.
+
 # ReadNetcdf
-Reads a netcdf file.
+Reads a netcdf file.  
 Example to read the file `test.nc` in the current directory:
 ```
 import WriteNetcdf
